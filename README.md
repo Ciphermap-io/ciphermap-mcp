@@ -1,6 +1,6 @@
 <!-- mcp-name: io.github.Ciphermap-io/ciphermap-mcp -->
 
-# CipherMap Local MCP Referee, `pre-commit` Hook & Multi-SCM CI Integration (`v1.0.6`)
+# CipherMap Local MCP Referee, `pre-commit` Hook & Multi-SCM CI Integration (`v1.0.7`)
 
 [![Validate MCP Server Schema & Stdio Protocol](https://github.com/Ciphermap-io/ciphermap-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Ciphermap-io/ciphermap-mcp/actions/workflows/ci.yml)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.Ciphermap--io%2Fciphermap--mcp-7c3aed)](https://registry.modelcontextprotocol.io/v0/servers?search=ciphermap)
@@ -8,7 +8,7 @@
 [![CycloneDX CBOM](https://img.shields.io/badge/CycloneDX-1.6%20%26%201.7%20CBOM-0ea5e9)](https://cyclonedx.org/tool-center/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](LICENSE)
 
-Configuration templates, `pre-commit` hook definitions, and Official MCP Registry metadata (`server.json`) for running **[CipherMap](https://www.ciphermap.io/?utm_source=mcp_readme&utm_medium=readme&utm_campaign=mcp_ecosystem&utm_content=hero_brand)** (`v1.0.6`) as:
+Configuration templates, `pre-commit` hook definitions, and Official MCP Registry metadata (`server.json`) for running **[CipherMap](https://www.ciphermap.io/?utm_source=mcp_readme&utm_medium=readme&utm_campaign=mcp_ecosystem&utm_content=hero_brand)** (`v1.0.7`) as:
 1. A **100% local `stdio` Model Context Protocol (MCP) Referee** (`11` tools, `0` open network sockets) inside **Claude Code**, **Cursor**, **VS Code (`@mcp`)**, **GitHub Copilot**, and **Windsurf** (`ciphermap mcp --workspace .`).
 2. A **shift-left `pre-commit` hook** scanning staged diffs in `<250ms` (`--staged --offline`).
 3. A **zero-egress CI/CD gate & signed CycloneDX 1.6 / 1.7 (ECMA-424) CBOM generator** across **GitHub Actions**, **Bitbucket Pipelines / Data Center**, **GitLab CI**, and **Azure DevOps**.
@@ -19,7 +19,7 @@ Configuration templates, `pre-commit` hook definitions, and Official MCP Registr
 
 ---
 
-## 1. Local `stdio` MCP Server (`ciphermap mcp` — 11 Tools in `v1.0.6`)
+## 1. Local `stdio` MCP Server (`ciphermap mcp` — 11 Tools in `v1.0.7`)
 
 CipherMap's local MCP server auto-detects both newline-delimited JSON-RPC 2.0 and `Content-Length` framed `stdio` with zero network egress, exposing **11 deterministic verification & compliance tools**:
 
@@ -35,7 +35,7 @@ CipherMap's local MCP server auto-detects both newline-delimited JSON-RPC 2.0 an
 | `ciphermap_verify_workspace_clean` | Verifies zero remaining policy blockers and validates `Ed25519 + ML-DSA-65` ProofBundles prior to commit. |
 | `ciphermap_generate_cbom` | Emits deterministic CycloneDX 1.7 or 1.6 (ECMA-424) CBOM summaries across source, `.jar`/`.whl` archives, and `.p12`/`.jks` keystores. |
 | `ciphermap_generate_pqc_wrapper` | Previews zero-code compensating PQC termination configs (`Envoy`, `NGINX`, `HAProxy`, `Caddy`, `Traefik`, `Apache`, `stunnel`, `K8s`, `IPsec`, `cert-manager`, `CNSA 2.0`). |
-| `ciphermap_compliance_crosswalk` | Maps workspace cryptographic assets across **16 global regulatory mandates** (`CNSA 2.0`, `PCI-DSS 4.0.1`, `FedRAMP`, `CMMC 2.0`, `EU DORA`, `NIS2`, `OSCAL 1.1.2`, etc.). |
+| `ciphermap_compliance_crosswalk` | Maps workspace cryptographic assets across **17 global regulatory mandates** (`CNSA 2.0`, `PCI-DSS 4.0.1`, `FedRAMP`, `CMMC 2.0`, `EU DORA`, `NIS2`, `OSCAL 1.1.2`, etc.). |
 
 ### Cursor (`.cursor/mcp.json`) & VS Code (`.vscode/mcp.json`)
 
@@ -127,3 +127,10 @@ Use [`Ciphermap-io/ciphermap-action`](https://github.com/Ciphermap-io/ciphermap-
 - **Instant Public GitHub & Bitbucket URL Scanner:** [ciphermap.io/scan](https://www.ciphermap.io/scan?utm_source=mcp_readme&utm_medium=readme&utm_campaign=mcp_ecosystem&utm_content=footer_scan)
 - **Methodology & Scope Boundaries:** [ciphermap.io/methodology](https://www.ciphermap.io/methodology?utm_source=mcp_readme&utm_medium=readme&utm_campaign=mcp_ecosystem&utm_content=footer_methodology)
 - **3PAO / QSA Assessor Workbench & 1-Page InfoSec Zero-Egress Memo:** [ciphermap.io/for-assessors](https://www.ciphermap.io/for-assessors?utm_source=mcp_readme&utm_medium=readme&utm_campaign=mcp_ecosystem&utm_content=footer_assessors) · [ciphermap.io/procurement-memo](https://www.ciphermap.io/procurement-memo?utm_source=mcp_readme&utm_medium=readme&utm_campaign=mcp_ecosystem&utm_content=footer_memo)
+- **npm Package (`@ciphermap/mcp`):** [https://www.npmjs.com/package/@ciphermap/mcp](https://www.npmjs.com/package/@ciphermap/mcp)
+- **Offline PQC Code Scanner & CycloneDX 1.7 CBOM:** [https://www.ciphermap.io/pqc-code-scanner](https://www.ciphermap.io/pqc-code-scanner)
+- **2027 100-Day TLS & PQC Benchmark (5,818 Domains) & In-Browser Verifier:** [ciphermap.io/benchmarks](https://www.ciphermap.io/benchmarks) · [ciphermap.io/verify](https://www.ciphermap.io/verify)
+
+---
+
+*Maintained by **Ciphermap Technologies LLC** ([www.ciphermap.io](https://www.ciphermap.io), United States).*
